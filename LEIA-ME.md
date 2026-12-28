@@ -1,9 +1,9 @@
 # Use3D — site e GitHub Pages
 
-Site estático de orçamento online, modelagem e impressão 3D. Os arquivos publicados ficam em `docs/`:
+Site estático enxuto em dois focos: uma landing page para makers de impressão 3D + uma subpágina de calculadora de orçamento 3D (tráfego de quem "trampa com 3D"). Clientes print-on-demand são atendidos pelo WhatsApp/Instagram. Os arquivos publicados ficam em `docs/`:
 
-- `docs/index.html` — página principal com duas portas: cliente print-on-demand (Creation Lab + formulário interativo de orçamento pelo site em `.3MF`, `.STL`, modelagem 3D, tamanho, quantidade, material e envio formatado direto para o WhatsApp) e maker (estimador grátis + painel local de pedidos no navegador)
-- `docs/studio.html` — página do Use3D Studio (SaaS para makers): plano Free local disponível e Premium em lista de espera, sem checkout enquanto backend/pagamento não existirem
+- `docs/index.html` — landing page clean do Use3D Studio, focada em quem trabalha com impressão 3D (maker): proposta, ferramenta, 3 passos, planos Free × Premium e FAQ
+- `docs/orcamento-3d.html` — única subpágina pública: calculadora de orçamento 3D (presets, custo, preço sugerido, copiar resumo e enviar estimativa pelo WhatsApp) + painel local de pedidos com exportação CSV. Pensada para tráfego de makers que buscam "quanto cobrar pela impressão 3D"
 - `docs/termos.html` — Termos de Uso
 - `docs/privacidade.html` — Política de Privacidade
 - `docs/lgpd.html` — LGPD e Direitos do Titular (Lei nº 13.709/2018)
@@ -19,7 +19,7 @@ A etapa atual roda 100% no navegador, sem servidor de aplicação:
 
 - **Estimador:** calcula filamento (com perdas), máquina/tempo, extras, custo unitário, preço sugerido com margem e total por quantidade.
 - **Painel local:** pedidos, status, prazo, pago/a receber ficam apenas em `localStorage` no navegador do maker (`use3d_studio_painel_v1`), com exportação CSV. Não publica nem envia dados de clientes.
-- **Premium honesto:** sincronização em nuvem, página própria, estoque/relatórios e assinatura dependem de uma etapa futura com contas, banco de dados e pagamento. Até lá, a página `studio.html` usa lista de espera pelo WhatsApp e não vende assinatura.
+- **Premium honesto:** sincronização em nuvem, página própria, estoque/relatórios e assinatura dependem de uma etapa futura com contas, banco de dados e pagamento. Até lá, a landing usa lista de espera pelo WhatsApp e não vende assinatura.
 
 Para transformar o Premium em produto pago, será necessária uma aplicação separada (contas/banco/pagamento) ligada a partir deste site estático; não tente coletar senhas ou pagamentos em formulários do GitHub Pages.
 
