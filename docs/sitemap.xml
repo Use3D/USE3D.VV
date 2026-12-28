@@ -32,6 +32,12 @@
     </image:image>
   </url>
   <url>
+    <loc>https://use3d.github.io/USE3D.VV/studio.html</loc>
+    <lastmod>2026-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://use3d.github.io/USE3D.VV/termos.html</loc>
     <lastmod>2026-11-10</lastmod>
     <changefreq>monthly</changefreq>

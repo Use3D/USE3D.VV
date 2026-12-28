@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#111110">
 <title>Use3D — Orçamento, Modelagem e Impressão 3D Sob Medida | Vila Velha, ES</title>
-<meta name="description" content="Faça seu orçamento de modelagem e impressão 3D online na Use3D. Informe seu arquivo .3MF/.STL ou ideia e envie direto para o WhatsApp. Vila Velha, ES para todo o Brasil.">
+<meta name="description" content="Orçamento de modelagem e impressão 3D sob medida na Use3D, com Creation Lab e envio pelo WhatsApp. Para makers: estimador e painel de pedidos grátis no navegador, com Premium em lista de espera. Vila Velha, ES para todo o Brasil.">
 <meta name="keywords" content="orçamento impressão 3D, imprimir arquivo STL, imprimir arquivo 3MF, modelagem 3D sob medida, impressão 3D Vila Velha, impressão 3D Espírito Santo, peças personalizadas 3D, protótipos 3D, colecionáveis 3D, Use3D">
 <meta name="author" content="Use3D">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -154,6 +154,22 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "O prazo varia conforme tamanho, necessidade de modelagem, material e acabamento. A estimativa de prazo e valor é confirmada rapidamente após o envio do seu resumo no WhatsApp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sou maker: o que é grátis e o que é Premium no Use3D Studio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Grátis hoje, no navegador e sem cadastro: estimador de custo/preço sugerido e painel local de pedidos com exportação CSV. O Premium está em lista de espera, sem cobrança, e deve adicionar nuvem, página própria, custos avançados, estoque e relatórios."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O painel de pedidos salva meus clientes no site da Use3D?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. No plano Free, os pedidos ficam apenas no armazenamento local do navegador do usuário, sem envio para servidores da Use3D e sem publicação. É possível exportar em CSV e limpar os dados locais."
           }
         }
       ]
@@ -708,6 +724,120 @@ details p{font-size:14px;line-height:1.72;color:#d0c7c2;max-width:640px;margin:-
 .lightbox-close{position:absolute;right:12px;top:12px;width:36px;height:36px;border:1px solid #ffffff55;border-radius:50%;background:#171411ed;font-size:19px;cursor:pointer;z-index:2}
 .lightbox-close:hover{background:var(--orange);color:#170e09}
 
+/* Dual audience, Creation Lab, free tools & Use3D Studio */
+.nav{gap:19px;font-size:12px}
+.audience{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:580px;margin:-4px 0 20px}
+.audience-card{display:grid;gap:2px;padding:13px 15px;border:1px solid var(--line-strong);border-radius:6px;background:#171412d9;transition:border-color .2s,background .2s,transform .2s}
+.audience-card:hover{border-color:var(--orange);background:#221a15;transform:translateY(-2px)}
+.audience-card small{font:9px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--peach)}
+.audience-card strong{font-size:13.5px;color:#fff;line-height:1.3}
+.audience-card span{font-size:12px;color:#bcaea3;line-height:1.45}
+
+.lab-heading{margin:26px 0 12px;font:11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#9e3207}
+.lab-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.lab-card{background:#fff;border:1px solid #e3ded8;border-radius:6px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s var(--ease),box-shadow .3s,border-color .3s}
+.lab-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px #2f1e1214;border-color:#d8470666}
+.lab-visual{height:112px;position:relative;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 110%,#e84d002b,transparent 70%),linear-gradient(135deg,#eeeae5,#fff)}
+.lab-visual-dark{background:radial-gradient(ellipse at 50% 115%,#ff5a0055,transparent 65%),linear-gradient(145deg,#241915,#100d0b)}
+.lab-sign{font:400 34px/1 var(--display);letter-spacing:.06em;color:#ff8b3d;text-shadow:0 0 14px #ff5a00b3,0 0 34px #ff5a0066;transform:rotate(-2deg)}
+.lab-qr{width:64px;height:64px;background:repeating-conic-gradient(#1a1512 0 25%,#fff 0 50%);background-size:16px 16px;border:6px solid #fff;box-shadow:0 8px 20px #3a241433}
+.lab-keyring{display:flex;align-items:center;gap:8px;transform:rotate(-5deg)}
+.lab-keyring i{display:block;width:30px;height:30px;border:4px solid #d84706;border-radius:50%}
+.lab-keyring b{padding:8px 11px;border-radius:4px;background:#191410;color:#fff;font:10px var(--mono);letter-spacing:.06em}
+.lab-puzzle{display:grid;grid-template-columns:repeat(2,27px);gap:4px;transform:rotate(-6deg)}
+.lab-puzzle i{height:27px;border-radius:5px}
+.lab-puzzle i:nth-child(1){background:#ff5a00}.lab-puzzle i:nth-child(2){background:#191410}.lab-puzzle i:nth-child(3){background:#ff9b50}.lab-puzzle i:nth-child(4){background:#e7ded5;border:1px solid #d8cec2}
+.lab-info{padding:16px;display:flex;flex-direction:column;flex:1;justify-content:space-between;gap:12px}
+.lab-info h3{font-size:13.5px;margin:0 0 5px;color:#191817}
+.lab-info p{font-size:12.5px;line-height:1.55;color:#5e544d;margin:0}
+.lab-note{margin:14px 0 0;font-size:12.5px;color:#6a5f57}
+
+.tools-section{background:radial-gradient(ellipse at 85% 8%,#ff5a0014,transparent 42%),#141211;border-bottom:1px solid var(--line)}
+.tools-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:20px;align-items:start}
+.tool-card{background:#1c1a18;border:1px solid var(--line-strong);border-radius:8px;padding:22px;display:grid;gap:16px}
+.tool-card-head{display:grid;gap:6px}
+.tool-badge{justify-self:start;padding:4px 9px;border-radius:999px;background:#25d36622;border:1px solid #25d36666;color:#98f2ba;font:9px var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.tool-badge.premium{background:#ff5a0024;border-color:#ff5a0066;color:#ffd5b5}
+.tool-card h3{font-size:20px;margin:0;color:#fff}
+.tool-card-head p{margin:0;font-size:13.5px;line-height:1.65;color:#c9bbb1}
+.tool-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tool-actions{display:flex;flex-wrap:wrap;gap:10px}
+.tool-btn{min-height:42px;padding:0 15px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:5px;border:1px solid var(--line-strong);background:#141211;color:#f0e7df;font:11px var(--mono);letter-spacing:.04em;text-transform:uppercase;cursor:pointer;transition:border-color .2s,background .2s,transform .2s}
+.tool-btn:hover{border-color:var(--orange);background:#261a13;transform:translateY(-1px)}
+.tool-btn.primary{background:var(--orange);border-color:var(--orange);color:#170e09;font-weight:700}
+.tool-btn.primary:hover{background:#ff7a29}
+.tool-msg{display:none;padding:11px 13px;border-radius:6px;border:1px solid #25d36666;background:#10291b;color:#ccf5dc;font-size:13px;font-weight:600}
+.tool-msg.visible{display:block}
+.est-result{border:1px solid #ff5a0055;background:#121110;border-radius:6px;padding:16px;display:grid;gap:10px}
+.est-total{font:400 42px/1 var(--display);color:var(--peach);letter-spacing:.02em}
+.est-lines{display:grid;gap:6px;font-size:13px;color:#d8cec6}
+.est-lines div{display:flex;justify-content:space-between;gap:14px;padding-bottom:6px;border-bottom:1px dashed #ffffff1f}
+.est-lines div:last-child{border-bottom:0;padding-bottom:0}
+.est-lines strong{color:#fff;white-space:nowrap}
+.premium-lock{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 13px;border:1px dashed #ff5a0077;border-radius:6px;background:#2a180ecc;color:#ffdcc6;font-size:12.5px;line-height:1.5}
+.premium-lock a{color:var(--peach);font-weight:800;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+
+.panel-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.panel-stat{padding:11px 12px;border:1px solid var(--line);border-radius:6px;background:#121110;display:grid;gap:2px}
+.panel-stat span{font:8.5px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:#b3a398}
+.panel-stat strong{font-size:15px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.order-list{display:grid;gap:9px;max-height:510px;overflow:auto;padding-right:3px}
+.order-card{border:1px solid var(--line);border-radius:6px;background:#141211;padding:13px;display:grid;gap:8px}
+.order-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.order-client{font-size:14px;font-weight:800;color:#fff;line-height:1.3}
+.order-item{font-size:12.5px;color:#c9bbb1;line-height:1.45}
+.order-status{min-height:32px;padding:5px 7px;border-radius:999px;border:1px solid #ff5a0066;background:#2a180e;color:#ffd5b5;font:10px var(--mono);cursor:pointer}
+.order-status[data-status="Entregue"],.order-status[data-status="Pronto para entrega"]{background:#10291b;border-color:#25d36666;color:#98f2ba}
+.order-status[data-status="Cancelado"]{background:#2a1212;border-color:#ff6b6b66;color:#ffb9b9}
+.order-meta{display:flex;flex-wrap:wrap;gap:5px 14px;font:10.5px var(--mono);color:#b7a99f}
+.pay-bar{height:7px;border-radius:999px;background:#2b2521;overflow:hidden}
+.pay-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--wa-dark),var(--wa))}
+.order-actions{display:flex;justify-content:flex-end}
+.order-delete{min-height:30px;padding:0 10px;border-radius:4px;border:1px solid #ffffff26;background:transparent;color:#d8cbc2;font:10px var(--mono);cursor:pointer}
+.order-delete:hover{border-color:#ff6b6b;color:#ffb9b9}
+.panel-empty{padding:22px 16px;text-align:center;border:1px dashed #ffffff38;border-radius:6px;color:#cfc2b9;font-size:13px;line-height:1.65}
+.panel-privacy{margin:0;font-size:12px;line-height:1.6;color:#bdaea3}
+.panel-privacy a{color:var(--peach);text-decoration:underline;text-underline-offset:2px}
+
+.studio-section{background:radial-gradient(ellipse at 12% 20%,#ff5a0017,transparent 44%),#100f0f;border-bottom:1px solid var(--line)}
+.pricing-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:1020px;margin:0 auto}
+.price-card{position:relative;border:1px solid var(--line);border-radius:8px;background:#191715;padding:27px;display:grid;gap:16px;align-content:start}
+.price-card.featured{border-color:#ff5a0088;background:linear-gradient(160deg,#2b1a10,#191512 58%);box-shadow:0 22px 48px #00000055}
+.price-badge{position:absolute;top:-11px;right:18px;padding:5px 10px;border-radius:999px;background:var(--orange);color:#170e09;font:9px var(--mono);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.price-card h3{font:400 34px/1 var(--display);margin:0;color:#fff;letter-spacing:.02em}
+.price-value{font:400 52px/1 var(--display);color:var(--peach)}
+.price-card.featured .price-value{color:#ffb27a}
+.price-sub{font-size:13px;color:#c9bbb1;line-height:1.6;margin:-8px 0 0}
+.feature-list{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:13.5px;line-height:1.55;color:#e2d8d1}
+.feature-list li:before{content:'✓';margin-right:9px;color:var(--wa);font-weight:800}
+.feature-list li.off{color:#8f8278}
+.feature-list li.off:before{content:'×';color:#8f8278}
+.price-note{font-size:12px;line-height:1.6;color:#aa9a8e;margin:0}
+.roadmap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.roadmap-card{padding:18px;border:1px solid var(--line);border-radius:6px;background:#171412;display:grid;gap:6px}
+.roadmap-card span{font:9px var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--peach)}
+.roadmap-card strong{color:#fff;font-size:14px}
+.roadmap-card p{margin:0;font-size:12.5px;line-height:1.6;color:#bfb1a7}
+
+@media(max-width:980px){
+  .lab-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tools-grid,.pricing-grid{grid-template-columns:1fr}
+  .roadmap{grid-template-columns:1fr}
+}
+@media(max-width:650px){
+  .audience{grid-template-columns:1fr}
+  .lab-strip{grid-template-columns:1fr}
+  .lab-card{display:grid;grid-template-columns:112px 1fr}
+  .lab-visual{height:auto;min-height:118px}
+  .lab-sign{font-size:25px}
+  .tool-card{padding:16px}
+  .tool-fields{grid-template-columns:1fr}
+  .panel-stats{grid-template-columns:1fr 1fr}
+  .order-top{align-items:stretch;flex-direction:column}
+  .order-status{align-self:flex-start}
+  .price-card{padding:21px}
+}
+
 @media(max-width:980px){
   .wrap{width:calc(100% - 40px)}
   .hero .wrap{grid-template-columns:1fr;gap:24px}
@@ -787,7 +917,7 @@ details p{font-size:14px;line-height:1.72;color:#d0c7c2;max-width:640px;margin:-
 
 <div class="announcement">
   <div class="wrap">
-    <span class="announce-left"><i class="announce-dot"></i> ORÇAMENTO ONLINE 3D — ENVIE .3MF / .STL OU PEÇA MODELAGEM DIRETO PARA O NOSSO WHATSAPP.</span>
+    <span class="announce-left"><i class="announce-dot"></i> CLIENTES: ORÇAMENTO PELO WHATSAPP · MAKERS: ESTIMADOR E PAINEL GRÁTIS NO NAVEGADOR.</span>
     <span class="place">VILA VELHA — ES &nbsp; / &nbsp; ENVIO PARA TODO O BRASIL</span>
   </div>
 </div>
@@ -803,8 +933,9 @@ details p{font-size:14px;line-height:1.72;color:#d0c7c2;max-width:640px;margin:-
     </a>
     <nav class="nav" id="nav" aria-label="Navegação principal">
       <a href="#orcamento">Fazer orçamento</a>
-      <a href="#o-que-criamos">O que criamos</a>
-      <a href="#como-funciona">Como funciona</a>
+      <a href="#o-que-criamos">Creation Lab</a>
+      <a href="#ferramentas">Ferramentas grátis</a>
+      <a href="studio.html">Para makers</a>
       <a href="#portfolio">Portfólio</a>
       <a href="#duvidas">Dúvidas</a>
       <a class="nav-cta" href="#orcamento">Pedir orçamento <span class="arrow">↗</span></a>
@@ -824,14 +955,27 @@ details p{font-size:14px;line-height:1.72;color:#d0c7c2;max-width:640px;margin:-
       <div class="hero-copy">
         <div class="eyebrow">MODELAGEM + IMPRESSÃO 3D SOB MEDIDA · VILA VELHA — ES</div>
         <h1>VOCÊ <em>IMAGINA.</em><br><span class="line-amber">A USE3D CRIA.</span></h1>
-        <p class="hero-lead">Quer imprimir um arquivo <strong>.3MF / .STL</strong> ou precisa que a gente crie a <strong>modelagem 3D do zero</strong>? Preencha os detalhes da sua peça abaixo e envie seu orçamento montado direto para o nosso WhatsApp.</p>
+        <p class="hero-lead">Quer imprimir um arquivo <strong>.3MF / .STL</strong> ou precisa que a gente crie a <strong>modelagem 3D do zero</strong>? Preencha os detalhes da sua peça abaixo e envie seu orçamento montado direto para o nosso WhatsApp. E se você já imprime para outros, teste grátis nossas ferramentas de estimativa e pedidos.</p>
         <div class="hero-actions">
           <a class="button" href="#orcamento">Gostaria de fazer um orçamento <span class="arrow">↗</span></a>
-          <a class="button-outline" href="#portfolio">Ver peças do portfólio ↓</a>
+          <a class="button-outline" href="#para-makers">Sou maker: conhecer o Studio ↓</a>
+        </div>
+        <div class="audience" aria-label="Escolha como usar a Use3D">
+          <a class="audience-card" href="#orcamento">
+            <small>Cliente · Print on demand</small>
+            <strong>Quero imprimir sob demanda</strong>
+            <span>Creation Lab, modelagem e orçamento direto no WhatsApp.</span>
+          </a>
+          <a class="audience-card" href="studio.html">
+            <small>Maker · SaaS Use3D Studio</small>
+            <strong>Tenho impressora e preciso organizar</strong>
+            <span>Free no navegador hoje; Premium em lista de espera.</span>
+          </a>
         </div>
         <div class="hero-badges">
           <span><i></i>Aceitamos .3MF, .STL e .OBJ</span>
           <span><i></i>Modelagem sob medida</span>
+          <span><i></i>Estimador + painel grátis p/ makers</span>
           <span><i></i>Vila Velha — ES para todo o Brasil</span>
         </div>
       </div>
@@ -1123,10 +1267,10 @@ details p{font-size:14px;line-height:1.72;color:#d0c7c2;max-width:640px;margin:-
     <div class="wrap">
       <div class="section-head">
         <div>
-          <div class="eyebrow">POSSIBILIDADES REAIS</div>
-          <h2 class="section-title">ESCOLHA O TIPO DE PEÇA PARA <em>ORÇAR.</em></h2>
+          <div class="eyebrow">CREATION LAB USE3D</div>
+          <h2 class="section-title">ESCOLHA, PERSONALIZE E <em>PEÇA.</em></h2>
         </div>
-        <p class="section-intro">Clique em qualquer categoria abaixo para já preencher automaticamente seu orçamento e contar o que você precisa.</p>
+        <p class="section-intro">Do presente personalizado ao letreiro com seu nome: escolha um formato abaixo para já preencher automaticamente seu orçamento e contar o que você precisa.</p>
       </div>
 
       <div class="service-grid" id="serviceGrid">
@@ -1225,6 +1369,230 @@ details p{font-size:14px;line-height:1.72;color:#d0c7c2;max-width:640px;margin:-
             </button>
           </div>
         </article>
+      </div>
+
+      <h3 class="lab-heading">Formatos personalizáveis do Creation Lab</h3>
+      <div class="lab-strip">
+        <article class="lab-card">
+          <div class="lab-visual lab-visual-dark" aria-hidden="true">
+            <span class="lab-sign">SEU NOME</span>
+            <span class="illustrative">visual ilustrativo</span>
+          </div>
+          <div class="lab-info">
+            <div>
+              <h3>LETREIRO / LUMINÁRIA COM NOME</h3>
+              <p>Letras em relevo, placas iluminadas e nomes personalizados para parede, mesa, loja ou presente.</p>
+            </div>
+            <button type="button" class="service-action" data-select-category="Decoração / Colecionável">
+              <span>ORÇAR LETREIRO</span><span aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="lab-card">
+          <div class="lab-visual" aria-hidden="true">
+            <span class="lab-qr"></span>
+            <span class="illustrative">visual ilustrativo</span>
+          </div>
+          <div class="lab-info">
+            <div>
+              <h3>PLACA COM BASE + QR CODE 3D</h3>
+              <p>Nome/símbolo com base e QR Code em relevo para Pix, WhatsApp, Wi-Fi ou link da sua marca.</p>
+            </div>
+            <button type="button" class="service-action" data-select-category="Brinde / Evento">
+              <span>ORÇAR PLACA QR</span><span aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="lab-card">
+          <div class="lab-visual" aria-hidden="true">
+            <span class="lab-keyring"><i></i><b>FOTO • LOGO</b></span>
+            <span class="illustrative">visual ilustrativo</span>
+          </div>
+          <div class="lab-info">
+            <div>
+              <h3>CHAVEIRO DE FOTO OU LOGO</h3>
+              <p>Chaveiros coloridos a partir de imagem, desenho ou logo — para uso pessoal, brindes e eventos.</p>
+            </div>
+            <button type="button" class="service-action" data-select-category="Brinde / Evento">
+              <span>ORÇAR CHAVEIRO</span><span aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="lab-card">
+          <div class="lab-visual" aria-hidden="true">
+            <span class="lab-puzzle"><i></i><i></i><i></i><i></i></span>
+            <span class="illustrative">visual ilustrativo</span>
+          </div>
+          <div class="lab-info">
+            <div>
+              <h3>QUEBRA-CABEÇA PERSONALIZADO</h3>
+              <p>Transforme uma imagem em quebra-cabeça colorido (até 4 cores) para presente ou decoração.</p>
+            </div>
+            <button type="button" class="service-action" data-select-category="Presente personalizado">
+              <span>ORÇAR PUZZLE</span><span aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </article>
+      </div>
+      <p class="lab-note">Os visuais acima são ilustrativos. Formato final, cores, material e valor são confirmados com a Use3D no WhatsApp antes da produção.</p>
+    </div>
+  </section>
+
+  <!-- FERRAMENTAS GRÁTIS: ESTIMADOR + PAINEL LOCAL -->
+  <section class="section tools-section" id="ferramentas">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">FERRAMENTAS GRÁTIS · SEM CADASTRO</div>
+          <h2 class="section-title">CALCULE E ORGANIZE <em>AGORA.</em></h2>
+        </div>
+        <p class="section-intro">Para o cliente, uma estimativa rápida antes de pedir. Para quem imprime, uma base de preço e um painel simples de pedidos. Tudo roda no seu navegador — nada é enviado para um servidor.</p>
+      </div>
+
+      <div class="tools-grid">
+        <!-- ESTIMADOR -->
+        <form class="tool-card" id="estimatorForm" novalidate>
+          <div class="tool-card-head">
+            <span class="tool-badge">Free · estimador instantâneo</span>
+            <h3>Quanto custa imprimir uma peça?</h3>
+            <p>Informe peso, tempo e seus custos. É uma estimativa para referência — o orçamento final da Use3D é confirmado no WhatsApp.</p>
+          </div>
+
+          <div class="tool-fields">
+            <div class="field">
+              <label for="estMaterial">Material</label>
+              <select class="select" id="estMaterial">
+                <option value="PLA" data-price="95">PLA</option>
+                <option value="PETG" data-price="120">PETG</option>
+                <option value="ABS" data-price="110">ABS</option>
+                <option value="Flexível" data-price="150">Flexível (TPU)</option>
+                <option value="Outro">Outro / informar</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="estFilamentPrice">Filamento (R$/kg)</label>
+              <input class="input" id="estFilamentPrice" type="number" min="0" step="0.01" value="95" inputmode="decimal">
+            </div>
+            <div class="field">
+              <label for="estWeight">Peso da peça (g)</label>
+              <input class="input" id="estWeight" type="number" min="0" step="1" value="180" inputmode="decimal">
+            </div>
+            <div class="field">
+              <label for="estHours">Tempo de impressão (h)</label>
+              <input class="input" id="estHours" type="number" min="0" step="0.5" value="6" inputmode="decimal">
+            </div>
+            <div class="field">
+              <label for="estMachineRate">Custo da máquina (R$/h)</label>
+              <input class="input" id="estMachineRate" type="number" min="0" step="0.5" value="8" inputmode="decimal">
+            </div>
+            <div class="field">
+              <label for="estWaste">Perdas / descarte (%)</label>
+              <input class="input" id="estWaste" type="number" min="0" max="100" step="1" value="10" inputmode="decimal">
+            </div>
+            <div class="field">
+              <label for="estExtras">Extras por peça (R$)</label>
+              <input class="input" id="estExtras" type="number" min="0" step="0.01" value="0" inputmode="decimal">
+            </div>
+            <div class="field">
+              <label for="estQty">Quantidade</label>
+              <input class="input" id="estQty" type="number" min="1" step="1" value="1" inputmode="numeric">
+            </div>
+            <div class="field">
+              <label for="estMargin">Margem sobre o custo (%)</label>
+              <input class="input" id="estMargin" type="number" min="0" step="5" value="40" inputmode="decimal">
+            </div>
+          </div>
+
+          <div class="est-result" aria-live="polite">
+            <div>
+              <span class="tool-badge">Preço sugerido por peça</span>
+              <div class="est-total" id="estUnitPrice">R$ 0,00</div>
+            </div>
+            <div class="est-lines">
+              <div><span>Filamento (com perdas)</span><strong id="estFilamentCost">R$ 0,00</strong></div>
+              <div><span>Máquina / tempo</span><strong id="estMachineCost">R$ 0,00</strong></div>
+              <div><span>Custo por peça</span><strong id="estUnitCost">R$ 0,00</strong></div>
+              <div><span>Total para a quantidade</span><strong id="estTotalPrice">R$ 0,00</strong></div>
+            </div>
+          </div>
+
+          <div class="premium-lock">
+            <span><strong>Premium:</strong> energia por kWh, taxa de falha, cenários de lucro e markup por canal.</span>
+            <a href="#para-makers">Ver Studio ↗</a>
+          </div>
+
+          <div class="tool-actions">
+            <button type="button" class="tool-btn primary" id="estUseQuote">Usar no orçamento ↗</button>
+            <button type="button" class="tool-btn" id="estSavePanel">Salvar estimativa no painel</button>
+          </div>
+          <div class="tool-msg" id="estMsg" role="status" aria-live="polite"></div>
+        </form>
+
+        <!-- PAINEL LOCAL -->
+        <form class="tool-card" id="orderForm" novalidate>
+          <div class="tool-card-head">
+            <span class="tool-badge">Free · painel no navegador</span>
+            <h3>Painel de pedidos</h3>
+            <p>Anote cliente, peça, valores, prazo e status. Este é o MVP gratuito e local do Use3D Studio.</p>
+          </div>
+
+          <div class="tool-msg" id="panelMsg" role="status" aria-live="polite"></div>
+
+          <div class="tool-fields">
+            <div class="field">
+              <label for="orderClient">Cliente <span class="req">*</span></label>
+              <input class="input" id="orderClient" type="text" autocomplete="off" placeholder="Nome do cliente">
+            </div>
+            <div class="field">
+              <label for="orderItem">Pedido / peça <span class="req">*</span></label>
+              <input class="input" id="orderItem" type="text" autocomplete="off" placeholder="Ex.: 10 chaveiros">
+            </div>
+            <div class="field">
+              <label for="orderTotal">Valor total (R$) <span class="req">*</span></label>
+              <input class="input" id="orderTotal" type="number" min="0" step="0.01" placeholder="0,00" inputmode="decimal">
+            </div>
+            <div class="field">
+              <label for="orderPaid">Valor pago (R$)</label>
+              <input class="input" id="orderPaid" type="number" min="0" step="0.01" value="0" inputmode="decimal">
+            </div>
+            <div class="field">
+              <label for="orderStatus">Status</label>
+              <select class="select" id="orderStatus">
+                <option>Orçamento</option>
+                <option>Aprovado</option>
+                <option>Imprimindo</option>
+                <option>Pronto para entrega</option>
+                <option>Entregue</option>
+                <option>Cancelado</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="orderDeadline">Prazo</label>
+              <input class="input" id="orderDeadline" type="date">
+            </div>
+          </div>
+
+          <div class="tool-actions">
+            <button type="submit" class="tool-btn primary">Adicionar pedido</button>
+            <button type="button" class="tool-btn" id="panelExport">Exportar CSV</button>
+            <button type="button" class="tool-btn" id="panelClear">Limpar painel</button>
+          </div>
+
+          <div class="panel-stats" aria-label="Resumo do painel local">
+            <div class="panel-stat"><span>Pedidos</span><strong id="panelCount">0</strong></div>
+            <div class="panel-stat"><span>Total vendido</span><strong id="panelTotal">R$ 0,00</strong></div>
+            <div class="panel-stat"><span>Recebido</span><strong id="panelReceived">R$ 0,00</strong></div>
+            <div class="panel-stat"><span>A receber</span><strong id="panelDue">R$ 0,00</strong></div>
+          </div>
+
+          <div class="order-list" id="orderList"></div>
+          <div class="panel-empty" id="orderEmpty">Nenhum pedido salvo ainda neste navegador.<br>Adicione o primeiro pedido acima — ou salve uma estimativa ao lado.</div>
+
+          <p class="panel-privacy"><strong>Privacidade:</strong> os pedidos ficam apenas no armazenamento local deste navegador (localStorage). Nada é enviado para a Use3D nem publicado no site. Limpar os dados do navegador apaga o painel — exporte o CSV para guardar uma cópia. Veja <a href="privacidade.html">Privacidade</a> e <a href="lgpd.html">LGPD</a>.</p>
+        </form>
       </div>
     </div>
   </section>
@@ -1376,6 +1744,78 @@ details p{font-size:14px;line-height:1.72;color:#d0c7c2;max-width:640px;margin:-
     </div>
   </section>
 
+  <!-- USE3D STUDIO · PARA MAKERS -->
+  <section class="section studio-section" id="para-makers">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">USE3D STUDIO · PARA QUEM JÁ IMPRIME</div>
+          <h2 class="section-title">SUA IMPRESSORA, <em>SEU NEGÓCIO ORGANIZADO.</em></h2>
+        </div>
+        <p class="section-intro">Para makers, ateliês e pequenas empresas de impressão 3D: comece grátis no navegador e entre na lista para os recursos Premium quando a nuvem e a cobrança forem lançadas.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <article class="price-card">
+          <span class="price-badge">Grátis agora</span>
+          <h3>Free</h3>
+          <div class="price-value">R$ 0</div>
+          <p class="price-sub">Para testar, calcular e organizar sem cadastro.</p>
+          <ul class="feature-list">
+            <li>Estimador instantâneo de custo e preço sugerido</li>
+            <li>Painel local de pedidos, status e pagamentos</li>
+            <li>Exportar pedidos em CSV</li>
+            <li>Dados somente neste navegador</li>
+            <li class="off">Sincronização em nuvem</li>
+            <li class="off">Página própria de orçamento</li>
+          </ul>
+          <a class="tool-btn primary" href="#ferramentas">Testar as ferramentas grátis ↑</a>
+          <p class="price-note">Sem cartão, sem conta e sem envio de dados para servidor neste MVP.</p>
+        </article>
+
+        <article class="price-card featured">
+          <span class="price-badge">Lista de espera</span>
+          <h3>Premium</h3>
+          <div class="price-value">Em breve</div>
+          <p class="price-sub">Preço e cobrança serão anunciados antes da abertura — nada é cobrado agora.</p>
+          <ul class="feature-list">
+            <li>Tudo do Free, com sincronização em nuvem</li>
+            <li>Pedidos ilimitados e acesso multi-dispositivo</li>
+            <li>Página de orçamento com sua logo, cores e WhatsApp</li>
+            <li>Custos avançados: energia, falha, margem e canais</li>
+            <li>Estoque de filamento, relatórios e lembretes</li>
+            <li>Subdomínio/domínio próprio do seu negócio</li>
+          </ul>
+          <a class="tool-btn primary" href="https://wa.me/5528999669974?text=Ol%C3%A1%2C%20Use3D!%20Sou%20maker%20e%20quero%20entrar%20na%20lista%20do%20plano%20Premium%20do%20Use3D%20Studio." target="_blank" rel="noopener noreferrer">Entrar na lista pelo WhatsApp ↗</a>
+          <p class="price-note">Interesse manifestado pelo WhatsApp/Instagram não é compra nem assinatura.</p>
+        </article>
+      </div>
+
+      <div class="roadmap" aria-label="Evolução do Use3D Studio">
+        <article class="roadmap-card">
+          <span>Agora · navegador</span>
+          <strong>Free funcionando</strong>
+          <p>Estimador, painel local e exportação CSV — validação com makers reais, sem custo de servidor.</p>
+        </article>
+        <article class="roadmap-card">
+          <span>Depois · nuvem</span>
+          <strong>Contas e sincronização</strong>
+          <p>Login, backup dos pedidos e página própria por negócio, com privacidade e LGPD revisadas.</p>
+        </article>
+        <article class="roadmap-card">
+          <span>Depois · monetização</span>
+          <strong>Assinatura Premium</strong>
+          <p>Cobrança recorrente e, no futuro, vitrine/rede de makers parceiros recebendo demanda print-on-demand.</p>
+        </article>
+      </div>
+
+      <div class="tool-actions" style="margin-top:20px">
+        <a class="button" href="studio.html">Abrir página completa do Studio <span class="arrow">↗</span></a>
+        <a class="button-outline" href="#ferramentas">Usar estimador e painel grátis ↓</a>
+      </div>
+    </div>
+  </section>
+
   <!-- FAQ -->
   <section class="section faq" id="duvidas">
     <div class="wrap faq-grid">
@@ -1407,6 +1847,14 @@ details p{font-size:14px;line-height:1.72;color:#d0c7c2;max-width:640px;margin:-
           <summary>Quanto tempo leva para ficar pronto?</summary>
           <p>O prazo varia conforme tamanho, necessidade de modelagem, material e acabamento. A estimativa completa e o valor são passados logo após o envio do seu resumo no WhatsApp.</p>
         </details>
+        <details>
+          <summary>Sou maker: o que é grátis e o que é Premium no Use3D Studio?</summary>
+          <p>Grátis hoje, direto no navegador e sem cadastro: estimador de custo/preço sugerido e painel local de pedidos com exportação CSV. O Premium, ainda em lista de espera e sem cobrança, deve adicionar sincronização em nuvem, página própria de orçamento, custos avançados, estoque e relatórios. Veja a página <a href="studio.html" style="color:var(--peach);text-decoration:underline">Use3D Studio</a>.</p>
+        </details>
+        <details>
+          <summary>O painel de pedidos salva meus clientes no site da Use3D?</summary>
+          <p>Não. No plano Free deste site, os pedidos ficam apenas no armazenamento local do seu navegador (localStorage) para você consultar no mesmo aparelho. Eles não são enviados para servidores da Use3D nem publicados. Para guardar uma cópia, use “Exportar CSV”; limpar os dados do navegador apaga o painel local.</p>
+        </details>
       </div>
     </div>
   </section>
@@ -1416,9 +1864,11 @@ details p{font-size:14px;line-height:1.72;color:#d0c7c2;max-width:640px;margin:-
     <div class="wrap">
       <div class="eyebrow">PRONTO PARA TIRAR DO PAPEL?</div>
       <h2 class="section-title">TEM UMA PEÇA OU IDEIA? <em>VAMOS ORÇAR.</em></h2>
-      <p>Monte seu resumo no formulário do site ou mande uma mensagem direta no WhatsApp e Instagram da Use3D.</p>
+      <p>Monte seu resumo no formulário do site, mande uma mensagem direta no WhatsApp e Instagram da Use3D — ou, se você imprime para outros, teste as ferramentas grátis do Studio.</p>
       <div class="final-actions">
         <a class="button" href="#orcamento">Ir para o orçamento do site ↑</a>
+        <a class="button-outline" href="#ferramentas">Estimador + painel grátis ↓</a>
+        <a class="button-outline" href="studio.html">Use3D Studio para makers ↗</a>
         <a class="button-outline" href="https://wa.me/5528999669974?text=Oi%2C%20vim%20pelo%20site%20da%20Use3D%20e%20quero%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer">WhatsApp direto ↗</a>
         <a class="button-outline" href="https://instagram.com/use3d.vv" target="_blank" rel="noopener noreferrer">Instagram @use3d.vv ↗</a>
       </div>
@@ -1439,7 +1889,9 @@ details p{font-size:14px;line-height:1.72;color:#d0c7c2;max-width:640px;margin:-
       <p class="footer-summary">Modelagem e impressão 3D sob medida, de Vila Velha — ES para todo o Brasil.</p>
       <div class="footer-links">
         <a href="#orcamento">Fazer orçamento</a>
-        <a href="#o-que-criamos">O que criamos</a>
+        <a href="#o-que-criamos">Creation Lab</a>
+        <a href="#ferramentas">Ferramentas grátis</a>
+        <a href="studio.html">Use3D Studio</a>
         <a href="#como-funciona">Como funciona</a>
         <a href="#portfolio">Portfólio</a>
         <a href="#duvidas">Dúvidas</a>
@@ -1970,6 +2422,269 @@ details p{font-size:14px;line-height:1.72;color:#d0c7c2;max-width:640px;margin:-
   // Initial state
   syncConditionalPanels();
   updatePreview();
+})();
+</script>
+<script>
+(()=>{
+  'use strict';
+  const $=id=>document.getElementById(id);
+  const BRL=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'});
+  const fmt=v=>BRL.format(Number.isFinite(v)?v:0);
+  const STATUSES=['Orçamento','Aprovado','Imprimindo','Pronto para entrega','Entregue','Cancelado'];
+
+  function num(el,fallback=0){
+    if(!el)return fallback;
+    const raw=String(el.value||'').replace(/\s/g,'').replace(',','.');
+    const v=parseFloat(raw);
+    return Number.isFinite(v)?v:fallback;
+  }
+  function clamp(v,min,max){return Math.min(max,Math.max(min,v));}
+  function showMsg(el,text,isError=false){
+    if(!el)return;
+    el.textContent=text;
+    el.classList.add('visible');
+    el.style.borderColor=isError?'#ff6b6b88':'';
+    el.style.background=isError?'#2a1212':'';
+    el.style.color=isError?'#ffb9b9':'';
+    clearTimeout(el._t);
+    el._t=setTimeout(()=>{el.classList.remove('visible');el.style.borderColor='';el.style.background='';el.style.color='';},4200);
+  }
+
+  /* ===== Estimador grátis ===== */
+  const estimatorForm=$('estimatorForm');
+  const estMaterial=$('estMaterial'), estFilamentPrice=$('estFilamentPrice'), estWeight=$('estWeight'),
+    estHours=$('estHours'), estMachineRate=$('estMachineRate'), estWaste=$('estWaste'),
+    estExtras=$('estExtras'), estQty=$('estQty'), estMargin=$('estMargin'), estMsg=$('estMsg');
+
+  function computeEstimate(){
+    const weightG=Math.max(0,num(estWeight,0));
+    const hours=Math.max(0,num(estHours,0));
+    const filamentPrice=Math.max(0,num(estFilamentPrice,0));
+    const waste=clamp(num(estWaste,0),0,100)/100;
+    const filament=(weightG/1000)*filamentPrice*(1+waste);
+    const machine=hours*Math.max(0,num(estMachineRate,0));
+    const extras=Math.max(0,num(estExtras,0));
+    const unitCost=filament+machine+extras;
+    const margin=Math.max(0,num(estMargin,0));
+    const unitPrice=unitCost*(1+margin/100);
+    const qty=Math.max(1,Math.round(num(estQty,1)||1));
+    return {
+      material:estMaterial&&estMaterial.selectedOptions[0]?estMaterial.selectedOptions[0].textContent.trim():'Material',
+      weightG,hours,filamentPrice,filament,machine,extras,unitCost,unitPrice,qty,
+      total:unitPrice*qty,margin
+    };
+  }
+
+  function renderEstimate(){
+    const c=computeEstimate();
+    const unitPrice=$('estUnitPrice'), filamentCost=$('estFilamentCost'), machineCost=$('estMachineCost'),
+      unitCost=$('estUnitCost'), totalPrice=$('estTotalPrice');
+    if(unitPrice)unitPrice.textContent=fmt(c.unitPrice);
+    if(filamentCost)filamentCost.textContent=fmt(c.filament);
+    if(machineCost)machineCost.textContent=fmt(c.machine+c.extras);
+    if(unitCost)unitCost.textContent=fmt(c.unitCost);
+    if(totalPrice)totalPrice.textContent=fmt(c.total);
+    return c;
+  }
+
+  function estimateSummary(c){
+    const hours=Number(c.hours.toFixed(1)).toLocaleString('pt-BR');
+    return `Estimativa do site: ${c.material} · ${c.weightG.toLocaleString('pt-BR')} g · ${hours}h de impressão · preço sugerido ${fmt(c.unitPrice)}/peça · total ${fmt(c.total)} para ${c.qty} un. (custo unitário ${fmt(c.unitCost)}, margem de ${c.margin.toLocaleString('pt-BR')}% sobre o custo).`;
+  }
+
+  if(estimatorForm){
+    estMaterial.addEventListener('change',()=>{
+      const opt=estMaterial.selectedOptions[0];
+      if(opt&&opt.dataset.price)estFilamentPrice.value=opt.dataset.price;
+      renderEstimate();
+    });
+    estimatorForm.addEventListener('input',renderEstimate);
+    estimatorForm.addEventListener('change',renderEstimate);
+    estimatorForm.addEventListener('submit',e=>e.preventDefault());
+
+    $('estUseQuote').addEventListener('click',()=>{
+      const c=renderEstimate();
+      const summary=estimateSummary(c);
+      const notes=$('quoteNotes'), qtyInput=$('quoteQty'), materialSelect=$('quoteMaterial');
+      if(notes){
+        notes.value=notes.value.trim()?notes.value.trim()+'\n\n'+summary:summary+'\nPreciso imprimir/modelar: ';
+        notes.dispatchEvent(new Event('input',{bubbles:true}));
+        notes.dispatchEvent(new Event('change',{bubbles:true}));
+      }
+      if(qtyInput){qtyInput.value=String(c.qty);qtyInput.dispatchEvent(new Event('input',{bubbles:true}));qtyInput.dispatchEvent(new Event('change',{bubbles:true}));}
+      if(materialSelect){
+        const opt=[...materialSelect.options].find(o=>o.value.startsWith(c.material));
+        if(opt){materialSelect.value=opt.value;materialSelect.dispatchEvent(new Event('change',{bubbles:true}));}
+      }
+      showMsg(estMsg,'Estimativa aplicada no orçamento do site. Complete seu nome/descrição e envie pelo WhatsApp.');
+      $('orcamento').scrollIntoView({behavior:'smooth'});
+      setTimeout(()=>{const n=$('quoteName');if(n)n.focus({preventScroll:true});},500);
+    });
+
+    $('estSavePanel').addEventListener('click',()=>{
+      const clientEl=$('orderClient');
+      if(!clientEl.value.trim()){
+        showMsg(estMsg,'Informe o nome do cliente no painel ao lado para salvar a estimativa.',true);
+        clientEl.scrollIntoView({behavior:'smooth',block:'center'});
+        setTimeout(()=>clientEl.focus({preventScroll:true}),450);
+        return;
+      }
+      const c=renderEstimate();
+      addOrder({
+        client:clientEl.value.trim(),
+        item:`Estimativa ${c.material} (${c.weightG.toLocaleString('pt-BR')}g · ${c.qty} un.)`,
+        total:c.total,paid:0,status:'Orçamento',deadline:''
+      });
+      showMsg(estMsg,'Estimativa salva no painel local.');
+      $('orderForm').scrollIntoView({behavior:'smooth',block:'start'});
+    });
+  }
+
+  /* ===== Painel local de pedidos (Free) ===== */
+  const PANEL_KEY='use3d_studio_painel_v1';
+  const orderForm=$('orderForm'), orderList=$('orderList'), orderEmpty=$('orderEmpty'), panelMsg=$('panelMsg');
+  let orders=[];
+  try{
+    const parsed=JSON.parse(localStorage.getItem(PANEL_KEY)||'[]');
+    if(Array.isArray(parsed))orders=parsed.filter(o=>o&&o.client&&o.item);
+  }catch{orders=[];}
+
+  function saveOrders(){
+    try{localStorage.setItem(PANEL_KEY,JSON.stringify(orders));return true;}
+    catch{return false;}
+  }
+  function fmtDate(iso){
+    if(!iso||!/^\d{4}-\d{2}-\d{2}$/.test(iso))return'';
+    const [y,m,d]=iso.split('-').map(Number);
+    return new Date(y,m-1,d).toLocaleDateString('pt-BR');
+  }
+  function addOrder(data){
+    orders.unshift({
+      id:String(Date.now())+'-'+Math.random().toString(36).slice(2,8),
+      client:String(data.client||'').trim(),
+      item:String(data.item||'').trim(),
+      total:Math.max(0,num({value:String(data.total||0)})),
+      paid:clamp(Math.max(0,num({value:String(data.paid||0)})),0,Math.max(0,num({value:String(data.total||0)}))),
+      status:STATUSES.includes(data.status)?data.status:'Orçamento',
+      deadline:String(data.deadline||''),
+      created:Date.now()
+    });
+    if(!saveOrders())showMsg(panelMsg,'Pedido adicionado nesta sessão, mas este navegador não permitiu salvar localmente. Exporte o CSV.',true);
+    renderOrders();
+  }
+
+  function renderOrders(){
+    if(!orderList)return;
+    orderList.textContent='';
+    let total=0,received=0,due=0;
+    orders.forEach(o=>{
+      o.total=Math.max(0,Number(o.total)||0);
+      o.paid=clamp(Math.max(0,Number(o.paid)||0),0,o.total);
+      if(o.status!=='Cancelado'){total+=o.total;received+=o.paid;due+=Math.max(0,o.total-o.paid);}
+
+      const card=document.createElement('article');
+      card.className='order-card';
+      card.dataset.status=o.status;
+
+      const top=document.createElement('div');top.className='order-top';
+      const titles=document.createElement('div');
+      const client=document.createElement('div');client.className='order-client';client.textContent=o.client;
+      const item=document.createElement('div');item.className='order-item';item.textContent=o.item;
+      titles.append(client,item);
+
+      const status=document.createElement('select');
+      status.className='order-status';status.dataset.status=o.status;
+      status.setAttribute('aria-label','Status do pedido de '+o.client);
+      STATUSES.forEach(s=>{
+        const opt=document.createElement('option');opt.value=s;opt.textContent=s;status.append(opt);
+      });
+      status.value=o.status;
+      status.addEventListener('change',()=>{
+        o.status=status.value;status.dataset.status=o.status;card.dataset.status=o.status;
+        if(!saveOrders())showMsg(panelMsg,'Status alterado nesta sessão, mas não foi possível salvar localmente.',true);
+        renderOrders();
+      });
+      top.append(titles,status);
+
+      const meta=document.createElement('div');meta.className='order-meta';
+      const left=Math.max(0,o.total-o.paid);
+      const deadline=fmtDate(o.deadline);
+      meta.textContent=`Total ${fmt(o.total)} · Pago ${fmt(o.paid)} · Falta ${fmt(left)}${deadline?' · Prazo '+deadline:''}`;
+
+      const bar=document.createElement('div');bar.className='pay-bar';bar.setAttribute('aria-hidden','true');
+      const fill=document.createElement('i');
+      fill.style.width=(o.total>0?clamp(o.paid/o.total*100,0,100):0)+'%';
+      bar.append(fill);
+
+      const actions=document.createElement('div');actions.className='order-actions';
+      const del=document.createElement('button');
+      del.type='button';del.className='order-delete';del.textContent='Excluir';
+      del.setAttribute('aria-label','Excluir pedido de '+o.client);
+      del.addEventListener('click',()=>{
+        if(!confirm('Excluir este pedido do painel local?'))return;
+        orders=orders.filter(x=>x.id!==o.id);
+        if(!saveOrders())showMsg(panelMsg,'Pedido removido nesta sessão, mas não foi possível atualizar o armazenamento local.',true);
+        else showMsg(panelMsg,'Pedido excluído do painel local.');
+        renderOrders();
+      });
+      actions.append(del);
+
+      card.append(top,meta,bar,actions);
+      orderList.append(card);
+    });
+
+    if(orderEmpty)orderEmpty.hidden=orders.length>0;
+    const count=$('panelCount'),sumTotal=$('panelTotal'),sumReceived=$('panelReceived'),sumDue=$('panelDue');
+    if(count)count.textContent=String(orders.length);
+    if(sumTotal)sumTotal.textContent=fmt(total);
+    if(sumReceived)sumReceived.textContent=fmt(received);
+    if(sumDue)sumDue.textContent=fmt(due);
+  }
+
+  if(orderForm){
+    orderForm.addEventListener('submit',e=>{
+      e.preventDefault();
+      const client=$('orderClient').value.trim(), item=$('orderItem').value.trim();
+      const total=num($('orderTotal'),-1), paid=Math.max(0,num($('orderPaid'),0));
+      if(!client){showMsg(panelMsg,'Informe o nome do cliente.',true);$('orderClient').focus();return;}
+      if(!item){showMsg(panelMsg,'Descreva o pedido/peça.',true);$('orderItem').focus();return;}
+      if(total<0){showMsg(panelMsg,'Informe um valor total válido.',true);$('orderTotal').focus();return;}
+      if(paid>total){showMsg(panelMsg,'O valor pago não pode ser maior que o valor total.',true);$('orderPaid').focus();return;}
+      addOrder({client,item,total,paid,status:$('orderStatus').value,deadline:$('orderDeadline').value});
+      showMsg(panelMsg,'Pedido adicionado ao painel local.');
+      orderForm.reset();
+      $('orderPaid').value='0';
+      $('orderClient').focus();
+    });
+
+    $('panelExport').addEventListener('click',()=>{
+      if(!orders.length){showMsg(panelMsg,'Nenhum pedido para exportar ainda.',true);return;}
+      const esc=v=>'"'+String(v??'').replace(/"/g,'""')+'"';
+      const rows=[['Cliente','Pedido','Valor total','Valor pago','A receber','Status','Prazo','Criado em'].join(';')];
+      orders.forEach(o=>{
+        rows.push([o.client,o.item,o.total.toFixed(2).replace('.',','),o.paid.toFixed(2).replace('.',','),Math.max(0,o.total-o.paid).toFixed(2).replace('.',','),o.status,fmtDate(o.deadline),o.created?new Date(o.created).toLocaleDateString('pt-BR'):''].map(esc).join(';'));
+      });
+      const blob=new Blob(['\ufeff'+rows.join('\r\n')],{type:'text/csv;charset=utf-8'});
+      const url=URL.createObjectURL(blob);
+      const a=document.createElement('a');
+      a.href=url;a.download='use3d-pedidos-'+new Date().toISOString().slice(0,10)+'.csv';
+      document.body.append(a);a.click();a.remove();
+      setTimeout(()=>URL.revokeObjectURL(url),1000);
+      showMsg(panelMsg,'CSV gerado. Guarde este arquivo com cuidado: ele contém os dados dos seus clientes.');
+    });
+
+    $('panelClear').addEventListener('click',()=>{
+      if(!orders.length){showMsg(panelMsg,'O painel já está vazio.',true);return;}
+      if(!confirm('Limpar todos os pedidos salvos neste navegador? Exporte o CSV antes se precisar da cópia.'))return;
+      orders=[];
+      try{localStorage.removeItem(PANEL_KEY);}catch{}
+      renderOrders();
+      showMsg(panelMsg,'Painel local limpo.');
+    });
+  }
+
+  renderEstimate();
+  renderOrders();
 })();
 </script>
 </body>
